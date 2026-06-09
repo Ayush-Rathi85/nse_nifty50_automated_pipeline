@@ -1,0 +1,102 @@
+{
+  "total_fact_rows": 50675,
+  "date_range": [
+    "2021-12-02",
+    "2026-12-02"
+  ],
+  "stock_count": 40,
+  "top_sharpe_stock": {
+    "ticker": "M&M.NS",
+    "sector": "Auto",
+    "ann_return_pct": 34.05,
+    "ann_vol_pct": 28.04,
+    "sharpe_ratio": 0.943,
+    "sortino_ratio": 1.02,
+    "max_drawdown_pct": -26.89,
+    "beta": 1.212,
+    "beta_ci_95_low": 1.123,
+    "beta_ci_95_high": 1.302,
+    "alpha_ann_pct": 23.95,
+    "r_squared": 0.363
+  },
+  "var_cvar": [
+    {
+      "confidence_level": "95%",
+      "hist_var_1d_pct": -1.36,
+      "hist_cvar_1d_pct": -1.889,
+      "param_var_1d_pct": -1.304,
+      "param_cvar_1d_pct": -1.65,
+      "expected_exceedance_pct": 5.0,
+      "actual_hist_exceedance_pct": 5.02,
+      "actual_param_exceedance_pct": 5.26
+    },
+    {
+      "confidence_level": "99%",
+      "hist_var_1d_pct": -2.092,
+      "hist_cvar_1d_pct": -2.851,
+      "param_var_1d_pct": -1.868,
+      "param_cvar_1d_pct": -2.148,
+      "expected_exceedance_pct": 1.0,
+      "actual_hist_exceedance_pct": 1.05,
+      "actual_param_exceedance_pct": 1.46
+    }
+  ],
+  "pca_pc1_var_pct": 29.04,
+  "pca_pc3_cum_pct": 42.82,
+  "oos_portfolios": [
+    {
+      "strategy": "Equal-Weight (40 Stocks)",
+      "oos_total_return_pct": 13.75,
+      "oos_ann_return_pct": 6.79,
+      "oos_ann_vol_pct": 12.6,
+      "oos_sharpe": 0.045,
+      "oos_max_drawdown_pct": -11.62
+    },
+    {
+      "strategy": "Min-Variance (10% Cap)",
+      "oos_total_return_pct": 1.44,
+      "oos_ann_return_pct": 0.73,
+      "oos_ann_vol_pct": 11.46,
+      "oos_sharpe": -0.473,
+      "oos_max_drawdown_pct": -13.31
+    },
+    {
+      "strategy": "Max-Sharpe (10% Cap)",
+      "oos_total_return_pct": 4.33,
+      "oos_ann_return_pct": 2.18,
+      "oos_ann_vol_pct": 12.73,
+      "oos_sharpe": -0.301,
+      "oos_max_drawdown_pct": -12.79
+    },
+    {
+      "strategy": "NIFTY 50 Benchmark (^NSEI)",
+      "oos_total_return_pct": 5.44,
+      "oos_ann_return_pct": 2.74,
+      "oos_ann_vol_pct": 13.51,
+      "oos_sharpe": -0.236,
+      "oos_max_drawdown_pct": -15.56
+    }
+  ],
+  "ma_backtest": [
+    {
+      "strategy": "NIFTY 50 Buy & Hold",
+      "oos_total_return_pct": 44.46,
+      "oos_ann_return_pct": 9.38,
+      "oos_ann_vol_pct": 12.87,
+      "oos_sharpe": 0.233,
+      "oos_max_drawdown_pct": -15.77,
+      "trades_executed": 1,
+      "time_in_market_pct": 100.0
+    },
+    {
+      "strategy": "50/200 SMA Crossover (1d Lag, 10 bps)",
+      "oos_total_return_pct": 19.45,
+      "oos_ann_return_pct": 4.43,
+      "oos_ann_vol_pct": 10.08,
+      "oos_sharpe": -0.194,
+      "oos_max_drawdown_pct": -16.94,
+      "trades_executed": 6,
+      "time_in_market_pct": 70.7
+    }
+  ]
+}

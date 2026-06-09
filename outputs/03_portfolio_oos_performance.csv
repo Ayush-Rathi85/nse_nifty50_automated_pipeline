@@ -1,0 +1,5 @@
+strategy,oos_total_return_pct,oos_ann_return_pct,oos_ann_vol_pct,oos_sharpe,oos_max_drawdown_pct
+Equal-Weight (40 Stocks),13.75,6.79,12.6,0.045,-11.62
+Min-Variance (10% Cap),1.44,0.73,11.46,-0.473,-13.31
+Max-Sharpe (10% Cap),4.33,2.18,12.73,-0.301,-12.79
+NIFTY 50 Benchmark (^NSEI),5.44,2.74,13.51,-0.236,-15.56
